@@ -1,0 +1,20 @@
+schema_version = "1.4"
+
+[task]
+name = "local/harbor-smoke"
+version = "1.0.0"
+description = "Minimal two-file smoke task for Harbor oracle/nop validation."
+authors = []
+keywords = ["smoke"]
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "shared"
+
+[agent]
+timeout_sec = 300.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
